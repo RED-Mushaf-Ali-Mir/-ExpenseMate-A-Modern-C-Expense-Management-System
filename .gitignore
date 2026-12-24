@@ -1,0 +1,10 @@
+# compiled files
+*.exe
+*.obj
+*.o
+
+# personal data created by the program
+Cred/*
+!Cred/.gitkeep
+User_Information/*/*
+!User_Information/*/.gitkeep
